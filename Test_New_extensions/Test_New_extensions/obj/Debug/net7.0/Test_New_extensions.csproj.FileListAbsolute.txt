@@ -1,0 +1,14 @@
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\bin\Debug\net7.0\Test_New_extensions.exe
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\bin\Debug\net7.0\Test_New_extensions.deps.json
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\bin\Debug\net7.0\Test_New_extensions.runtimeconfig.json
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\bin\Debug\net7.0\Test_New_extensions.dll
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\bin\Debug\net7.0\Test_New_extensions.pdb
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.AssemblyInfoInputs.cache
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.AssemblyInfo.cs
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.csproj.CoreCompileInputs.cache
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.dll
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\refint\Test_New_extensions.dll
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.pdb
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\Test_New_extensions.genruntimeconfig.cache
+C:\Users\6612\source\repos\Test_New_extensions\Test_New_extensions\obj\Debug\net7.0\ref\Test_New_extensions.dll

@@ -1,0 +1,400 @@
+Charlie,01-08-2025,09:00,Emergency,Discussed symptoms,Dr. Usman,45
+Emma,05-08-2025,11:00,Consultation,Critical case,Dr. Sara,45
+Emma,04-08-2025,11:00,Emergency,Critical case,Dr. Sara,60
+Charlie,03-08-2025,14:15,Emergency,No issues,Dr. Zainab,20
+Alice,02-08-2025,09:00,Emergency,No issues,Dr. Zainab,45
+Alice,05-08-2025,09:00,Consultation,No issues,Dr. Ali,25
+Alice,03-08-2025,16:45,Consultation,Improving,Dr. Ali,30
+Emma,05-08-2025,11:00,Follow-up,Discussed symptoms,Dr. Sara,30
+Emma,03-08-2025,11:00,Follow-up,Critical case,Dr. Usman,30
+Emma,02-08-2025,10:30,Follow-up,Critical case,Dr. Sara,20
+Alice,05-08-2025,10:30,Consultation,Monitor BP,Dr. Sara,20
+Emma,03-08-2025,14:15,Consultation,Discussed symptoms,Dr. Ali,25
+Emma,01-08-2025,16:45,Follow-up,Monitor BP,Dr. Sara,20
+Bob,03-08-2025,09:00,Follow-up,Critical case,Dr. Khan,45
+Bob,01-08-2025,14:15,Emergency,Monitor BP,Dr. Zainab,30
+Emma,02-08-2025,10:30,Emergency,Critical case,Dr. Usman,60
+Charlie,03-08-2025,16:45,Follow-up,Discussed symptoms,Dr. Usman,30
+Bob,02-08-2025,16:45,Consultation,Discussed symptoms,Dr. Zainab,30
+Charlie,02-08-2025,16:45,Emergency,Improving,Dr. Usman,60
+Charlie,05-08-2025,16:45,Emergency,Discussed symptoms,Dr. Sara,20
+Bob,01-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Khan,60
+Emma,04-08-2025,14:15,Follow-up,Critical case,Dr. Khan,20
+Charlie,01-08-2025,09:00,Follow-up,Improving,Dr. Zainab,30
+Emma,03-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Zainab,45
+David,05-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Ali,20
+Charlie,05-08-2025,09:00,Emergency,Discussed symptoms,Dr. Ali,60
+Emma,03-08-2025,09:00,Consultation,Improving,Dr. Ali,30
+Emma,03-08-2025,10:30,Consultation,Monitor BP,Dr. Khan,20
+Emma,04-08-2025,10:30,Follow-up,Improving,Dr. Ali,45
+Charlie,02-08-2025,10:30,Emergency,Monitor BP,Dr. Sara,25
+Alice,03-08-2025,14:15,Follow-up,Critical case,Dr. Khan,60
+Alice,05-08-2025,11:00,Emergency,Discussed symptoms,Dr. Ali,60
+Bob,04-08-2025,10:30,Emergency,Improving,Dr. Usman,20
+Emma,05-08-2025,11:00,Consultation,Discussed symptoms,Dr. Sara,20
+Alice,01-08-2025,14:15,Consultation,No issues,Dr. Khan,30
+Charlie,01-08-2025,10:30,Emergency,Improving,Dr. Sara,20
+David,02-08-2025,16:45,Follow-up,No issues,Dr. Zainab,25
+Bob,04-08-2025,14:15,Consultation,Critical case,Dr. Zainab,20
+Emma,01-08-2025,10:30,Emergency,Discussed symptoms,Dr. Khan,45
+Bob,01-08-2025,14:15,Follow-up,Critical case,Dr. Zainab,30
+David,01-08-2025,14:15,Follow-up,Improving,Dr. Khan,45
+David,03-08-2025,11:00,Emergency,Discussed symptoms,Dr. Ali,45
+Bob,01-08-2025,16:45,Emergency,Monitor BP,Dr. Khan,30
+David,01-08-2025,16:45,Consultation,Improving,Dr. Ali,45
+Alice,05-08-2025,10:30,Follow-up,Monitor BP,Dr. Zainab,60
+Bob,02-08-2025,16:45,Follow-up,Improving,Dr. Khan,30
+Charlie,05-08-2025,16:45,Follow-up,Critical case,Dr. Sara,60
+Bob,03-08-2025,11:00,Consultation,No issues,Dr. Sara,25
+Charlie,02-08-2025,16:45,Emergency,Monitor BP,Dr. Usman,60
+Emma,03-08-2025,11:00,Follow-up,Improving,Dr. Ali,45
+Bob,02-08-2025,09:00,Consultation,No issues,Dr. Zainab,20
+David,02-08-2025,14:15,Consultation,Discussed symptoms,Dr. Khan,30
+David,04-08-2025,10:30,Consultation,No issues,Dr. Khan,45
+Emma,04-08-2025,09:00,Emergency,Discussed symptoms,Dr. Sara,45
+Charlie,04-08-2025,10:30,Consultation,Monitor BP,Dr. Usman,45
+Charlie,04-08-2025,14:15,Consultation,Monitor BP,Dr. Zainab,60
+Charlie,01-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Zainab,60
+Bob,02-08-2025,10:30,Emergency,Critical case,Dr. Usman,20
+Bob,04-08-2025,16:45,Consultation,Critical case,Dr. Usman,60
+Charlie,04-08-2025,14:15,Follow-up,Improving,Dr. Usman,25
+Bob,01-08-2025,10:30,Emergency,Improving,Dr. Ali,60
+David,01-08-2025,09:00,Consultation,No issues,Dr. Ali,25
+Alice,04-08-2025,16:45,Consultation,Discussed symptoms,Dr. Khan,25
+Charlie,04-08-2025,10:30,Consultation,Monitor BP,Dr. Ali,20
+Bob,04-08-2025,14:15,Follow-up,Monitor BP,Dr. Usman,25
+Charlie,04-08-2025,09:00,Follow-up,Improving,Dr. Usman,45
+Bob,05-08-2025,09:00,Emergency,No issues,Dr. Zainab,20
+Emma,05-08-2025,10:30,Consultation,No issues,Dr. Usman,20
+Charlie,02-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Ali,25
+Emma,02-08-2025,16:45,Consultation,Monitor BP,Dr. Khan,45
+Charlie,02-08-2025,09:00,Consultation,Monitor BP,Dr. Khan,25
+Emma,03-08-2025,10:30,Follow-up,Improving,Dr. Zainab,20
+Emma,01-08-2025,14:15,Consultation,Monitor BP,Dr. Zainab,25
+David,05-08-2025,11:00,Emergency,Improving,Dr. Usman,25
+Alice,03-08-2025,11:00,Consultation,Improving,Dr. Zainab,45
+Emma,01-08-2025,14:15,Emergency,No issues,Dr. Zainab,45
+Alice,04-08-2025,10:30,Emergency,Discussed symptoms,Dr. Sara,45
+Bob,02-08-2025,16:45,Consultation,Improving,Dr. Khan,60
+Bob,03-08-2025,11:00,Follow-up,Critical case,Dr. Khan,30
+Alice,01-08-2025,11:00,Follow-up,Critical case,Dr. Sara,25
+Alice,02-08-2025,10:30,Follow-up,No issues,Dr. Khan,30
+Alice,04-08-2025,10:30,Consultation,No issues,Dr. Khan,30
+Alice,02-08-2025,16:45,Emergency,Improving,Dr. Zainab,30
+Charlie,03-08-2025,11:00,Follow-up,No issues,Dr. Ali,60
+Charlie,04-08-2025,14:15,Emergency,Improving,Dr. Zainab,45
+Emma,02-08-2025,09:00,Emergency,Discussed symptoms,Dr. Zainab,25
+Alice,02-08-2025,11:00,Consultation,Discussed symptoms,Dr. Usman,25
+David,04-08-2025,10:30,Consultation,Discussed symptoms,Dr. Sara,30
+Bob,03-08-2025,14:15,Emergency,Critical case,Dr. Zainab,20
+David,03-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Khan,25
+Alice,01-08-2025,16:45,Emergency,Discussed symptoms,Dr. Zainab,60
+David,01-08-2025,10:30,Emergency,Monitor BP,Dr. Sara,45
+Emma,01-08-2025,10:30,Consultation,Improving,Dr. Khan,30
+Emma,01-08-2025,09:00,Follow-up,Critical case,Dr. Usman,30
+Alice,01-08-2025,11:00,Consultation,Discussed symptoms,Dr. Khan,45
+Emma,04-08-2025,09:00,Emergency,No issues,Dr. Ali,20
+David,02-08-2025,14:15,Emergency,Monitor BP,Dr. Zainab,30
+Charlie,05-08-2025,09:00,Consultation,No issues,Dr. Sara,30
+Bob,03-08-2025,11:00,Follow-up,No issues,Dr. Sara,30
+Bob,04-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Sara,20
+David,01-08-2025,11:00,Consultation,No issues,Dr. Khan,30
+Charlie,03-08-2025,10:30,Consultation,Monitor BP,Dr. Usman,25
+Emma,01-08-2025,16:45,Consultation,Discussed symptoms,Dr. Zainab,25
+Alice,04-08-2025,16:45,Consultation,Monitor BP,Dr. Usman,45
+Emma,04-08-2025,10:30,Emergency,No issues,Dr. Usman,25
+Charlie,03-08-2025,16:45,Emergency,Monitor BP,Dr. Khan,30
+David,05-08-2025,10:30,Follow-up,No issues,Dr. Zainab,60
+Emma,02-08-2025,11:00,Follow-up,Discussed symptoms,Dr. Usman,45
+Alice,04-08-2025,09:00,Emergency,Discussed symptoms,Dr. Zainab,25
+David,03-08-2025,10:30,Emergency,Monitor BP,Dr. Zainab,20
+Emma,01-08-2025,11:00,Emergency,Monitor BP,Dr. Ali,30
+Emma,02-08-2025,09:00,Emergency,Improving,Dr. Usman,45
+Emma,04-08-2025,16:45,Emergency,Monitor BP,Dr. Ali,25
+David,05-08-2025,11:00,Consultation,Monitor BP,Dr. Khan,45
+Emma,04-08-2025,10:30,Emergency,Discussed symptoms,Dr. Zainab,60
+Alice,05-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Khan,20
+David,04-08-2025,09:00,Emergency,Discussed symptoms,Dr. Zainab,60
+David,02-08-2025,10:30,Follow-up,No issues,Dr. Khan,25
+Alice,05-08-2025,16:45,Follow-up,Improving,Dr. Zainab,60
+Bob,03-08-2025,09:00,Follow-up,Critical case,Dr. Khan,30
+David,04-08-2025,10:30,Follow-up,Improving,Dr. Khan,45
+Emma,03-08-2025,09:00,Consultation,Monitor BP,Dr. Usman,60
+Alice,04-08-2025,16:45,Consultation,Discussed symptoms,Dr. Ali,30
+Emma,03-08-2025,10:30,Emergency,Discussed symptoms,Dr. Ali,60
+Bob,05-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Zainab,45
+David,02-08-2025,14:15,Emergency,Monitor BP,Dr. Ali,20
+David,01-08-2025,10:30,Follow-up,Improving,Dr. Zainab,30
+Bob,02-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Zainab,25
+Emma,04-08-2025,16:45,Consultation,Discussed symptoms,Dr. Sara,45
+Alice,01-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Sara,60
+Bob,03-08-2025,09:00,Emergency,Monitor BP,Dr. Khan,30
+Charlie,04-08-2025,14:15,Consultation,No issues,Dr. Zainab,60
+Charlie,03-08-2025,10:30,Emergency,Monitor BP,Dr. Zainab,30
+David,05-08-2025,10:30,Consultation,No issues,Dr. Zainab,45
+Emma,03-08-2025,09:00,Consultation,Improving,Dr. Usman,30
+Emma,05-08-2025,14:15,Consultation,Discussed symptoms,Dr. Sara,45
+Alice,01-08-2025,16:45,Follow-up,Critical case,Dr. Zainab,60
+Alice,05-08-2025,10:30,Emergency,Improving,Dr. Sara,25
+Bob,05-08-2025,11:00,Follow-up,Monitor BP,Dr. Khan,60
+Emma,01-08-2025,16:45,Emergency,No issues,Dr. Zainab,20
+Charlie,01-08-2025,11:00,Emergency,Critical case,Dr. Sara,60
+David,01-08-2025,10:30,Emergency,Monitor BP,Dr. Khan,20
+Alice,02-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Sara,60
+Emma,03-08-2025,16:45,Consultation,Monitor BP,Dr. Usman,25
+Emma,03-08-2025,16:45,Consultation,Improving,Dr. Sara,20
+Alice,01-08-2025,14:15,Consultation,Critical case,Dr. Zainab,25
+Charlie,01-08-2025,09:00,Follow-up,Critical case,Dr. Usman,45
+Alice,02-08-2025,09:00,Consultation,Monitor BP,Dr. Zainab,45
+David,03-08-2025,10:30,Emergency,Critical case,Dr. Khan,20
+Bob,02-08-2025,16:45,Consultation,Discussed symptoms,Dr. Khan,25
+Charlie,03-08-2025,10:30,Emergency,Discussed symptoms,Dr. Usman,25
+Charlie,04-08-2025,09:00,Emergency,No issues,Dr. Usman,45
+Alice,05-08-2025,14:15,Emergency,Discussed symptoms,Dr. Khan,60
+Charlie,03-08-2025,11:00,Emergency,Improving,Dr. Ali,25
+Emma,05-08-2025,09:00,Consultation,Improving,Dr. Zainab,30
+Bob,05-08-2025,16:45,Consultation,No issues,Dr. Usman,25
+Alice,04-08-2025,10:30,Follow-up,Monitor BP,Dr. Zainab,25
+David,02-08-2025,10:30,Consultation,No issues,Dr. Khan,20
+Alice,02-08-2025,16:45,Consultation,Discussed symptoms,Dr. Usman,25
+Emma,02-08-2025,10:30,Follow-up,Monitor BP,Dr. Khan,25
+Bob,01-08-2025,10:30,Follow-up,No issues,Dr. Usman,25
+Bob,05-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Usman,60
+David,01-08-2025,09:00,Consultation,Improving,Dr. Sara,45
+David,03-08-2025,16:45,Consultation,Discussed symptoms,Dr. Ali,45
+Emma,02-08-2025,16:45,Follow-up,Monitor BP,Dr. Ali,20
+David,01-08-2025,09:00,Emergency,Improving,Dr. Sara,25
+Emma,05-08-2025,14:15,Follow-up,Improving,Dr. Usman,30
+Alice,02-08-2025,14:15,Consultation,Monitor BP,Dr. Usman,60
+Alice,03-08-2025,14:15,Follow-up,Monitor BP,Dr. Ali,60
+Bob,04-08-2025,09:00,Follow-up,Critical case,Dr. Zainab,25
+Emma,01-08-2025,16:45,Follow-up,No issues,Dr. Sara,25
+David,05-08-2025,10:30,Emergency,Monitor BP,Dr. Ali,45
+Bob,02-08-2025,10:30,Consultation,Discussed symptoms,Dr. Usman,20
+Bob,01-08-2025,09:00,Follow-up,No issues,Dr. Ali,20
+Bob,02-08-2025,09:00,Consultation,No issues,Dr. Ali,45
+David,04-08-2025,09:00,Consultation,Discussed symptoms,Dr. Usman,25
+Emma,02-08-2025,16:45,Follow-up,Critical case,Dr. Zainab,60
+Alice,02-08-2025,14:15,Emergency,Discussed symptoms,Dr. Khan,30
+Bob,03-08-2025,09:00,Consultation,Monitor BP,Dr. Khan,60
+David,05-08-2025,11:00,Emergency,Monitor BP,Dr. Zainab,60
+Alice,02-08-2025,10:30,Emergency,Monitor BP,Dr. Zainab,60
+Bob,01-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Sara,60
+David,01-08-2025,10:30,Consultation,Critical case,Dr. Sara,20
+Emma,04-08-2025,16:45,Consultation,Monitor BP,Dr. Zainab,20
+Bob,03-08-2025,14:15,Consultation,No issues,Dr. Usman,25
+Bob,01-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Zainab,25
+Charlie,02-08-2025,16:45,Consultation,Monitor BP,Dr. Zainab,60
+Emma,03-08-2025,09:00,Emergency,No issues,Dr. Sara,60
+Alice,05-08-2025,11:00,Follow-up,Improving,Dr. Ali,20
+Alice,04-08-2025,14:15,Consultation,Improving,Dr. Ali,45
+Bob,02-08-2025,16:45,Consultation,Discussed symptoms,Dr. Zainab,20
+Bob,05-08-2025,11:00,Follow-up,No issues,Dr. Zainab,25
+Emma,04-08-2025,11:00,Consultation,No issues,Dr. Usman,60
+Charlie,05-08-2025,11:00,Follow-up,Discussed symptoms,Dr. Khan,30
+Emma,01-08-2025,16:45,Emergency,Critical case,Dr. Khan,60
+Emma,02-08-2025,14:15,Consultation,Critical case,Dr. Sara,45
+Charlie,02-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Ali,30
+Charlie,01-08-2025,09:00,Follow-up,No issues,Dr. Usman,25
+Alice,01-08-2025,10:30,Consultation,No issues,Dr. Usman,45
+Emma,03-08-2025,09:00,Follow-up,Monitor BP,Dr. Khan,30
+Charlie,05-08-2025,16:45,Emergency,Improving,Dr. Zainab,60
+David,05-08-2025,16:45,Follow-up,Discussed symptoms,Dr. Ali,25
+David,02-08-2025,10:30,Follow-up,Discussed symptoms,Dr. Zainab,60
+Emma,05-08-2025,16:45,Emergency,No issues,Dr. Ali,60
+Emma,01-08-2025,14:15,Follow-up,Monitor BP,Dr. Zainab,20
+Emma,04-08-2025,11:00,Follow-up,Discussed symptoms,Dr. Sara,25
+Charlie,05-08-2025,10:30,Emergency,No issues,Dr. Khan,20
+Alice,05-08-2025,11:00,Consultation,Improving,Dr. Usman,30
+Alice,03-08-2025,10:30,Consultation,Monitor BP,Dr. Sara,60
+Emma,04-08-2025,16:45,Emergency,Improving,Dr. Usman,20
+Alice,04-08-2025,11:00,Follow-up,Monitor BP,Dr. Ali,60
+Bob,02-08-2025,09:00,Consultation,Improving,Dr. Usman,30
+David,03-08-2025,09:00,Consultation,Critical case,Dr. Khan,30
+Charlie,01-08-2025,10:30,Consultation,Critical case,Dr. Usman,25
+Bob,03-08-2025,16:45,Follow-up,Critical case,Dr. Zainab,30
+Alice,03-08-2025,09:00,Consultation,Critical case,Dr. Ali,20
+David,04-08-2025,10:30,Consultation,No issues,Dr. Zainab,30
+Alice,02-08-2025,16:45,Follow-up,Improving,Dr. Zainab,60
+Alice,05-08-2025,14:15,Emergency,Critical case,Dr. Ali,45
+Emma,02-08-2025,11:00,Consultation,Monitor BP,Dr. Usman,30
+David,03-08-2025,14:15,Follow-up,Critical case,Dr. Usman,20
+David,05-08-2025,16:45,Emergency,Critical case,Dr. Sara,25
+Charlie,03-08-2025,16:45,Consultation,No issues,Dr. Zainab,25
+David,02-08-2025,14:15,Follow-up,No issues,Dr. Sara,60
+Emma,03-08-2025,09:00,Follow-up,Critical case,Dr. Sara,25
+David,05-08-2025,16:45,Emergency,Critical case,Dr. Sara,30
+Bob,03-08-2025,09:00,Follow-up,Critical case,Dr. Ali,30
+Bob,01-08-2025,09:00,Follow-up,Critical case,Dr. Khan,25
+Emma,03-08-2025,09:00,Follow-up,Improving,Dr. Usman,45
+Alice,03-08-2025,14:15,Consultation,Critical case,Dr. Sara,25
+Charlie,02-08-2025,14:15,Follow-up,Monitor BP,Dr. Usman,45
+Emma,02-08-2025,10:30,Follow-up,No issues,Dr. Sara,60
+David,03-08-2025,16:45,Consultation,Critical case,Dr. Khan,25
+David,03-08-2025,09:00,Follow-up,Monitor BP,Dr. Ali,25
+Emma,05-08-2025,14:15,Follow-up,Improving,Dr. Usman,60
+Emma,03-08-2025,10:30,Consultation,Improving,Dr. Ali,30
+David,03-08-2025,14:15,Consultation,No issues,Dr. Usman,20
+David,02-08-2025,09:00,Consultation,Critical case,Dr. Zainab,60
+Bob,03-08-2025,09:00,Emergency,Critical case,Dr. Ali,30
+David,02-08-2025,16:45,Consultation,No issues,Dr. Ali,60
+Emma,05-08-2025,14:15,Emergency,Discussed symptoms,Dr. Ali,25
+Emma,04-08-2025,09:00,Emergency,No issues,Dr. Sara,30
+Bob,01-08-2025,11:00,Consultation,Improving,Dr. Khan,60
+David,03-08-2025,10:30,Consultation,Discussed symptoms,Dr. Sara,30
+Charlie,04-08-2025,16:45,Emergency,Monitor BP,Dr. Khan,30
+Bob,05-08-2025,10:30,Follow-up,Monitor BP,Dr. Khan,45
+Charlie,02-08-2025,09:00,Emergency,No issues,Dr. Ali,45
+Emma,03-08-2025,16:45,Follow-up,Critical case,Dr. Usman,25
+David,02-08-2025,09:00,Consultation,No issues,Dr. Ali,60
+Emma,03-08-2025,10:30,Consultation,Improving,Dr. Usman,20
+Alice,05-08-2025,09:00,Emergency,Monitor BP,Dr. Zainab,25
+David,04-08-2025,14:15,Emergency,Critical case,Dr. Khan,30
+David,01-08-2025,10:30,Follow-up,Monitor BP,Dr. Sara,20
+David,02-08-2025,10:30,Consultation,Improving,Dr. Usman,20
+Alice,04-08-2025,09:00,Emergency,Critical case,Dr. Ali,30
+Emma,01-08-2025,11:00,Consultation,Improving,Dr. Sara,30
+David,01-08-2025,11:00,Follow-up,Monitor BP,Dr. Khan,25
+Charlie,04-08-2025,11:00,Emergency,Monitor BP,Dr. Zainab,25
+David,04-08-2025,14:15,Follow-up,No issues,Dr. Usman,45
+Charlie,01-08-2025,11:00,Emergency,Improving,Dr. Ali,60
+David,02-08-2025,16:45,Follow-up,Monitor BP,Dr. Ali,45
+Charlie,05-08-2025,10:30,Follow-up,Monitor BP,Dr. Sara,20
+Emma,01-08-2025,09:00,Follow-up,Monitor BP,Dr. Khan,45
+Emma,01-08-2025,11:00,Emergency,Discussed symptoms,Dr. Khan,25
+David,02-08-2025,14:15,Follow-up,No issues,Dr. Sara,45
+David,02-08-2025,16:45,Follow-up,No issues,Dr. Khan,30
+Emma,02-08-2025,09:00,Emergency,No issues,Dr. Khan,20
+Alice,01-08-2025,16:45,Follow-up,Critical case,Dr. Ali,20
+David,02-08-2025,11:00,Emergency,Discussed symptoms,Dr. Usman,45
+Bob,05-08-2025,10:30,Emergency,Discussed symptoms,Dr. Sara,30
+Alice,05-08-2025,16:45,Emergency,Monitor BP,Dr. Zainab,60
+Alice,04-08-2025,14:15,Emergency,Improving,Dr. Zainab,45
+Bob,02-08-2025,14:15,Follow-up,No issues,Dr. Khan,25
+Bob,04-08-2025,11:00,Consultation,No issues,Dr. Sara,30
+Charlie,04-08-2025,14:15,Emergency,Improving,Dr. Khan,20
+Bob,05-08-2025,09:00,Follow-up,Critical case,Dr. Ali,60
+Alice,01-08-2025,14:15,Follow-up,No issues,Dr. Khan,45
+Alice,05-08-2025,11:00,Consultation,Improving,Dr. Zainab,60
+Bob,03-08-2025,16:45,Follow-up,Improving,Dr. Ali,45
+David,04-08-2025,14:15,Consultation,Discussed symptoms,Dr. Usman,45
+Bob,03-08-2025,16:45,Follow-up,No issues,Dr. Usman,20
+Alice,02-08-2025,11:00,Consultation,No issues,Dr. Ali,60
+David,02-08-2025,10:30,Consultation,Improving,Dr. Ali,60
+David,05-08-2025,11:00,Follow-up,No issues,Dr. Ali,30
+Emma,01-08-2025,16:45,Emergency,Improving,Dr. Khan,20
+Emma,01-08-2025,14:15,Emergency,Discussed symptoms,Dr. Khan,20
+Charlie,01-08-2025,16:45,Follow-up,Discussed symptoms,Dr. Khan,45
+Alice,01-08-2025,09:00,Emergency,Improving,Dr. Khan,60
+Emma,02-08-2025,16:45,Consultation,Monitor BP,Dr. Khan,25
+Emma,02-08-2025,16:45,Consultation,Discussed symptoms,Dr. Usman,60
+Charlie,04-08-2025,09:00,Consultation,Improving,Dr. Sara,30
+Alice,03-08-2025,09:00,Follow-up,Critical case,Dr. Sara,30
+Bob,01-08-2025,10:30,Follow-up,No issues,Dr. Zainab,60
+Alice,05-08-2025,10:30,Consultation,No issues,Dr. Sara,45
+Alice,03-08-2025,11:00,Consultation,Critical case,Dr. Zainab,25
+Charlie,05-08-2025,10:30,Follow-up,Discussed symptoms,Dr. Khan,20
+Emma,05-08-2025,10:30,Emergency,Improving,Dr. Khan,45
+David,01-08-2025,09:00,Emergency,Discussed symptoms,Dr. Usman,25
+Emma,01-08-2025,09:00,Follow-up,Monitor BP,Dr. Khan,20
+Alice,03-08-2025,14:15,Follow-up,No issues,Dr. Usman,20
+Bob,03-08-2025,11:00,Follow-up,Monitor BP,Dr. Usman,20
+Emma,01-08-2025,16:45,Emergency,Improving,Dr. Ali,45
+Charlie,03-08-2025,14:15,Emergency,Critical case,Dr. Sara,20
+Emma,05-08-2025,10:30,Follow-up,Critical case,Dr. Zainab,30
+David,03-08-2025,09:00,Follow-up,Improving,Dr. Ali,60
+Emma,05-08-2025,10:30,Follow-up,Critical case,Dr. Ali,45
+Alice,01-08-2025,16:45,Emergency,Critical case,Dr. Sara,45
+Alice,03-08-2025,16:45,Consultation,Monitor BP,Dr. Khan,30
+Bob,03-08-2025,14:15,Emergency,Improving,Dr. Khan,20
+David,05-08-2025,16:45,Follow-up,Discussed symptoms,Dr. Ali,45
+Emma,03-08-2025,10:30,Emergency,No issues,Dr. Usman,60
+Charlie,02-08-2025,14:15,Emergency,Critical case,Dr. Ali,45
+Emma,02-08-2025,16:45,Consultation,Critical case,Dr. Ali,45
+David,01-08-2025,09:00,Consultation,Critical case,Dr. Zainab,20
+Charlie,03-08-2025,10:30,Consultation,Improving,Dr. Khan,20
+Emma,04-08-2025,10:30,Emergency,No issues,Dr. Usman,25
+David,01-08-2025,16:45,Consultation,Improving,Dr. Khan,25
+David,04-08-2025,14:15,Consultation,Improving,Dr. Usman,45
+David,03-08-2025,14:15,Consultation,Critical case,Dr. Ali,45
+Charlie,01-08-2025,10:30,Emergency,Monitor BP,Dr. Zainab,30
+Emma,02-08-2025,11:00,Emergency,Monitor BP,Dr. Ali,30
+Emma,01-08-2025,09:00,Consultation,No issues,Dr. Ali,20
+David,02-08-2025,16:45,Emergency,Monitor BP,Dr. Sara,60
+Alice,05-08-2025,10:30,Consultation,Critical case,Dr. Sara,30
+Charlie,02-08-2025,10:30,Follow-up,No issues,Dr. Zainab,25
+Alice,05-08-2025,14:15,Emergency,Monitor BP,Dr. Khan,20
+Charlie,01-08-2025,09:00,Emergency,No issues,Dr. Khan,45
+Charlie,04-08-2025,14:15,Emergency,No issues,Dr. Zainab,20
+David,03-08-2025,09:00,Consultation,No issues,Dr. Zainab,25
+David,02-08-2025,09:00,Emergency,No issues,Dr. Usman,30
+Bob,03-08-2025,09:00,Consultation,Critical case,Dr. Sara,60
+Bob,03-08-2025,11:00,Follow-up,Improving,Dr. Sara,30
+Bob,05-08-2025,14:15,Consultation,Discussed symptoms,Dr. Zainab,25
+Charlie,05-08-2025,10:30,Follow-up,Improving,Dr. Usman,20
+Alice,05-08-2025,14:15,Emergency,Monitor BP,Dr. Ali,60
+Alice,02-08-2025,11:00,Follow-up,Discussed symptoms,Dr. Usman,25
+Alice,01-08-2025,11:00,Consultation,Discussed symptoms,Dr. Khan,60
+Alice,05-08-2025,11:00,Emergency,Discussed symptoms,Dr. Khan,25
+Alice,05-08-2025,09:00,Emergency,Discussed symptoms,Dr. Zainab,20
+Emma,03-08-2025,16:45,Emergency,Discussed symptoms,Dr. Sara,60
+Charlie,02-08-2025,09:00,Consultation,Improving,Dr. Ali,45
+Emma,03-08-2025,14:15,Consultation,Monitor BP,Dr. Khan,20
+Alice,03-08-2025,11:00,Follow-up,Improving,Dr. Khan,25
+Charlie,05-08-2025,10:30,Emergency,Critical case,Dr. Usman,60
+Emma,04-08-2025,10:30,Follow-up,Critical case,Dr. Zainab,20
+Emma,05-08-2025,09:00,Emergency,Monitor BP,Dr. Sara,25
+David,04-08-2025,09:00,Emergency,Monitor BP,Dr. Khan,25
+Charlie,04-08-2025,16:45,Emergency,No issues,Dr. Ali,30
+David,05-08-2025,11:00,Emergency,Discussed symptoms,Dr. Zainab,45
+David,04-08-2025,14:15,Follow-up,Monitor BP,Dr. Khan,25
+Charlie,02-08-2025,10:30,Follow-up,Discussed symptoms,Dr. Zainab,45
+David,01-08-2025,11:00,Emergency,Monitor BP,Dr. Usman,30
+Alice,03-08-2025,16:45,Consultation,Monitor BP,Dr. Khan,45
+Charlie,04-08-2025,14:15,Emergency,Critical case,Dr. Usman,25
+Alice,03-08-2025,14:15,Follow-up,No issues,Dr. Khan,20
+Bob,01-08-2025,11:00,Emergency,Improving,Dr. Usman,30
+Bob,04-08-2025,16:45,Consultation,Monitor BP,Dr. Khan,45
+Emma,03-08-2025,11:00,Emergency,Improving,Dr. Sara,45
+Alice,02-08-2025,11:00,Emergency,Monitor BP,Dr. Zainab,20
+Emma,02-08-2025,14:15,Follow-up,Discussed symptoms,Dr. Zainab,25
+Charlie,05-08-2025,09:00,Follow-up,Monitor BP,Dr. Sara,30
+Emma,01-08-2025,16:45,Emergency,No issues,Dr. Sara,30
+Emma,03-08-2025,10:30,Consultation,Monitor BP,Dr. Ali,45
+Charlie,03-08-2025,11:00,Consultation,Critical case,Dr. Zainab,30
+Emma,03-08-2025,09:00,Follow-up,Monitor BP,Dr. Sara,30
+Charlie,04-08-2025,14:15,Consultation,Monitor BP,Dr. Khan,60
+Emma,02-08-2025,10:30,Follow-up,No issues,Dr. Khan,45
+Emma,01-08-2025,09:00,Follow-up,Critical case,Dr. Usman,45
+Charlie,05-08-2025,16:45,Consultation,No issues,Dr. Sara,25
+David,03-08-2025,14:15,Follow-up,Monitor BP,Dr. Zainab,30
+Charlie,03-08-2025,10:30,Follow-up,No issues,Dr. Sara,20
+Bob,03-08-2025,10:30,Follow-up,Critical case,Dr. Ali,45
+Alice,03-08-2025,09:00,Follow-up,Discussed symptoms,Dr. Zainab,45
+Charlie,01-08-2025,09:00,Follow-up,Improving,Dr. Sara,25
+Alice,05-08-2025,09:00,Emergency,Improving,Dr. Usman,20
+Emma,04-08-2025,10:30,Emergency,Improving,Dr. Zainab,25
+David,04-08-2025,09:00,Emergency,No issues,Dr. Khan,30
+Charlie,02-08-2025,09:00,Consultation,No issues,Dr. Khan,45
+Charlie,03-08-2025,16:45,Emergency,Discussed symptoms,Dr. Ali,45
+David,05-08-2025,10:30,Consultation,Monitor BP,Dr. Khan,30
+David,02-08-2025,14:15,Consultation,Discussed symptoms,Dr. Sara,45
+Charlie,01-08-2025,11:00,Emergency,Monitor BP,Dr. Usman,20
+Alice,01-08-2025,16:45,Consultation,Improving,Dr. Ali,30
+Charlie,03-08-2025,09:00,Emergency,No issues,Dr. Khan,25
+Emma,02-08-2025,14:15,Emergency,Monitor BP,Dr. Khan,25
+Emma,04-08-2025,16:45,Follow-up,Critical case,Dr. Sara,60
+Alice,04-08-2025,11:00,Consultation,No issues,Dr. Ali,30
+Bob,05-08-2025,14:15,Consultation,Critical case,Dr. Khan,60
+Alice,01-08-2025,10:30,Follow-up,Monitor BP,Dr. Sara,30
+Charlie,05-08-2025,10:30,Follow-up,Improving,Dr. Ali,25
+Emma,01-08-2025,16:45,Emergency,Discussed symptoms,Dr. Khan,45
+Alice,03-08-2025,10:30,Consultation,No issues,Dr. Zainab,45
+Bob,01-08-2025,10:30,Consultation,Monitor BP,Dr. Sara,45
+Alice,02-08-2025,16:45,Emergency,No issues,Dr. Usman,20
+Emma,01-08-2025,11:00,Follow-up,No issues,Dr. Zainab,30
+David,02-08-2025,16:45,Consultation,Monitor BP,Dr. Sara,20
+Alice,05-08-2025,16:45,Follow-up,No issues,Dr. Usman,60
+David,05-08-2025,11:00,Follow-up,Critical case,Dr. Sara,60
+David,05-08-2025,09:00,Follow-up,No issues,Dr. Sara,25
+Bob,02-08-2025,11:00,Follow-up,No issues,Dr. Zainab,20
